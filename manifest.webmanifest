@@ -1,0 +1,19 @@
+{
+  "name": "Wishlist",
+  "short_name": "Wishlist",
+  "description": "Listas de cosas que quieres regalar y recibir",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f6fc",
+  "theme_color": "#7651c7",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
