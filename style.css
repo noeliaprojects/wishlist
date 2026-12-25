@@ -31,3 +31,6 @@ h2{font-size:1.03em;margin-bottom:9px}
 nav{margin-top:auto;padding-top:8px}
 nav button.active span{background:var(--soft);width:2em;margin:0 auto 4px;border-radius:8px}
 @media(min-width:650px){body{background:color-mix(in srgb,var(--bg) 60%,var(--line));padding:20px 12px}#app{min-height:calc(100dvh - 40px);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 36px #16102615;overflow:clip}header{border-radius:18px 18px 0 0}nav{border-radius:0 0 18px 18px}}
+
+
+.picture img[hidden]{display:none}.picture img:not([hidden])+.photo-placeholder{display:none}.photo-placeholder{font-size:1.75em}button:disabled{opacity:.55;cursor:wait}
